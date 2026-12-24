@@ -3,7 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Fady Mohamed</title>
+<title>Fady Mohamed Abdalla · Cybersecurity Student</title>
+<meta name="description" content="Fady Mohamed Abdalla, Computer Science (Cyber Security) student at Asia Pacific University, Malaysia. Networking, Linux, security operations and web projects.">
+<meta property="og:title" content="Fady Mohamed Abdalla · Cybersecurity Student">
+<meta property="og:description" content="Computer Science (Cyber Security) student at APU, Malaysia. Projects, tech stack, certifications and experience.">
+<meta property="og:image" content="https://fady-abdalla.github.io/img/headshot.jpg">
+<meta property="og:url" content="https://fady-abdalla.github.io/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,500;62..125,800;62..125,900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
@@ -25,20 +30,6 @@ nav b{font-family:Archivo;font-weight:900;font-stretch:80%;font-size:20px;margin
 nav b i{color:var(--red);font-style:normal}
 nav a{text-decoration:none;color:var(--mute);font-size:14.5px;font-weight:500}
 nav a:hover,nav a:focus-visible{color:var(--ink)}
-
-/* hero */
-.hero{position:relative;min-height:min(92vh,860px);display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);background:radial-gradient(120% 80% at 80% 20%,#1d2030 0%,var(--bg) 60%)}
-.hero .txt{padding:clamp(40px,8vw,110px) 20px 60px max(20px,calc((100vw - 1240px)/2 + 20px));display:flex;flex-direction:column;justify-content:center;gap:22px;z-index:2}
-.hero h1{font-size:clamp(64px,11vw,150px);font-weight:900;letter-spacing:-.02em;line-height:.9}
-.hero h1 span{display:block;color:var(--red)}
-.hero .lead{font-size:clamp(17px,1.8vw,20px);color:#d8d4cd;max-width:34ch}
-.tags{display:flex;flex-wrap:wrap;gap:8px}
-.tags span{border:1px solid #3a3c48;border-radius:99px;padding:6px 14px;font-size:14px;color:#dcd8d1}
-.hero .ph{position:relative;overflow:hidden}
-.hero .ph img{width:100%;height:100%;object-fit:cover;object-position:50% 80%;filter:saturate(1.05) contrast(1.05)}
-.hero .ph::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--bg) 0%,transparent 28%),linear-gradient(0deg,var(--bg) 0%,transparent 25%)}
-.flags{font-size:14px;color:var(--mute)}
-.flags b{color:var(--ink);font-weight:600}
 
 section{padding:clamp(64px,9vw,120px) 0}
 .kicker{color:var(--red);font-weight:600;font-size:15px;margin-bottom:12px}
@@ -63,7 +54,7 @@ figcaption{position:absolute;left:12px;bottom:12px;background:rgba(10,10,14,.72)
 .card p{color:var(--mute);font-size:14.5px;margin-top:4px}
 .card.wide{grid-column:span 2}
 .card.wide>img{aspect-ratio:auto;height:100%;max-height:520px;min-height:300px}
-.card.full{grid-column:1/-1}.uv{display:grid;grid-template-columns:1fr 1fr;gap:2px;padding:2px 0 0!important}.uv video{width:100%;aspect-ratio:16/10;object-fit:cover;background:#000}.card img.upper{object-position:50% 30%}.quad{display:flex;gap:2px;padding:0!important;overflow-x:auto;scroll-snap-type:x mandatory}.quad img{flex:0 0 calc(25% - 2px);aspect-ratio:3/4;scroll-snap-align:start}@media(max-width:600px){.quad img{flex-basis:calc(50% - 1px)}.uni{grid-template-columns:1fr 1fr}.uni img:first-child{grid-column:1/-1}}.card img.top{object-position:50% 70%}.uni{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr) minmax(0,1fr);gap:2px;padding:0!important}.uni img{height:100%;aspect-ratio:auto;max-height:520px;object-fit:cover}
+.card.full{grid-column:1/-1}.uv{display:grid;grid-template-columns:1fr 1fr;gap:2px;padding:2px 0 0!important}.uv video{width:100%;aspect-ratio:16/10;object-fit:cover;background:#000}.card img.upper{object-position:50% 30%}.quad{display:flex;gap:2px;padding:0!important;overflow-x:auto;scroll-snap-type:x mandatory}.quad img{flex:0 0 calc(25% - 2px);aspect-ratio:3/4;scroll-snap-align:start}@media(max-width:600px){.quad img{flex-basis:calc(50% - 1px)}.uni{grid-template-columns:1fr 1fr}.uni img:first-child{grid-column:1/-1}.uni img{height:240px}}.card img.top{object-position:50% 70%}.uni{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr) minmax(0,1fr);gap:2px;padding:0!important}.uni img{width:100%;height:clamp(240px,34vw,440px);aspect-ratio:auto!important;max-height:none;object-fit:cover}
 .duo{display:grid;grid-template-columns:1fr 1fr;gap:2px;padding:0!important}.duo img{aspect-ratio:3/4!important;height:auto!important;max-height:none!important}
 
 /* places */
@@ -115,10 +106,6 @@ footer b{color:var(--ink);font-family:Archivo;font-stretch:80%;font-size:22px}
 @media(prefers-reduced-motion:reduce){.rev{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
 
 @media(max-width:900px){
- .hero{grid-template-columns:1fr;min-height:auto}
- .hero .ph{order:-1;height:62vh;min-height:380px}
- .hero .ph::after{background:linear-gradient(0deg,var(--bg) 0%,transparent 45%)}
- .hero .txt{padding:0 20px 56px;margin-top:-120px}
  .fgrid{grid-template-columns:1fr}
  .mgrid{grid-template-columns:repeat(2,minmax(0,1fr))}
  .about .g{grid-template-columns:1fr}
@@ -129,35 +116,139 @@ footer b{color:var(--ink);font-family:Archivo;font-stretch:80%;font-size:22px}
  .skills div{flex-direction:column;gap:2px}
  .skills b{min-width:0}
 }
+
+/* professional header */
+.hero{background:radial-gradient(90% 70% at 85% 10%,#1b1e2c 0%,var(--bg) 62%);border-bottom:1px solid var(--line)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,.9fr);gap:clamp(32px,6vw,80px);align-items:center;padding-top:clamp(48px,8vw,104px);padding-bottom:clamp(48px,7vw,96px)}
+.role{display:inline-flex;align-items:center;gap:10px;color:#d9d5ce;font-size:15px;font-weight:500}
+.role i{width:8px;height:8px;border-radius:50%;background:#3ddc84;box-shadow:0 0 0 4px rgba(61,220,132,.15)}
+.hero h1{font-size:clamp(46px,7.2vw,92px);font-weight:900;letter-spacing:-.02em;line-height:.95;margin-top:18px}
+.hero h1 span{color:var(--red)}
+.hero .lead{font-size:clamp(17px,1.7vw,19.5px);color:#d8d4cd;max-width:52ch;margin-top:22px}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:12px 20px;border-radius:10px;font-weight:600;font-size:15px;text-decoration:none;border:1px solid #3a3c48;color:var(--ink)}
+.btn.pri{background:var(--red);border-color:var(--red);color:#fff}
+.btn:hover,.btn:focus-visible{border-color:var(--ink)}
+.btn.pri:hover,.btn.pri:focus-visible{background:#ff6357;border-color:#ff6357}
+.facts-row{display:flex;flex-wrap:wrap;gap:10px 26px;margin-top:30px;color:var(--mute);font-size:14.5px}
+.facts-row b{color:var(--ink);font-weight:600}
+.portrait{position:relative;justify-self:end;width:100%;max-width:420px}
+.portrait::before{content:"";position:absolute;inset:18px -18px -18px 18px;border:2px solid var(--red);border-radius:22px}
+.portrait img{position:relative;width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 30%;border-radius:22px;background:#fff;box-shadow:0 30px 60px rgba(0,0,0,.45)}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--line)}
+.stats div{padding:26px 20px;border-right:1px solid var(--line)}
+.stats div:last-child{border-right:0}
+.stats strong{display:block;font-family:Archivo;font-stretch:80%;font-weight:900;font-size:clamp(30px,3.6vw,44px);line-height:1}
+.stats span{color:var(--mute);font-size:14px}
+
+/* tech stack badges */
+.stack{display:grid;gap:22px;margin-top:36px}
+.srow{display:grid;grid-template-columns:170px minmax(0,1fr);gap:18px;align-items:start;border-top:1px solid var(--line);padding-top:18px}
+.srow h3{font-size:18px;font-stretch:85%;color:#e9e5de;padding-top:6px}
+.badges{display:flex;flex-wrap:wrap;gap:8px}
+.badges span{font-size:14px;font-weight:600;padding:7px 12px;border-radius:7px;color:#fff;letter-spacing:.01em}
+.b-sec span{background:#b3261e}.b-net span{background:#1b5fa8}.b-sys span{background:#2f3d52}.b-code span{background:#5b3aa8}.b-ai span{background:#0f766e}
+.badges span.lang-py{background:#3572a5}.badges span.lang-java{background:#b0721a}.badges span.lang-cpp{background:#00599c}.badges span.lang-cs{background:#68217a}
+
+/* certificate feature */
+.certfeat{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(20px,4vw,44px);align-items:center;background:var(--bg2);border:1px solid var(--line);border-radius:20px;padding:clamp(16px,2.4vw,26px);margin:26px 0 18px}
+.certfeat a.img{display:block;border-radius:12px;overflow:hidden;line-height:0}
+.certfeat img{width:100%;height:auto;transition:transform .4s ease}
+.certfeat a.img:hover img{transform:scale(1.02)}
+.certfeat .tagline{display:inline-block;font-size:13px;font-weight:600;color:#3ddc84;border:1px solid rgba(61,220,132,.4);border-radius:99px;padding:3px 10px;margin-bottom:12px}
+.certfeat h3{font-size:clamp(24px,2.6vw,32px)}
+.certfeat p{color:#cfcbc4;font-size:15.5px;margin-top:10px}
+.certfeat .meta{color:var(--mute);font-size:14px;margin-top:12px}
+
+/* life divider */
+.divider{padding:clamp(56px,8vw,96px) 0 0;text-align:left}
+.divider h2{font-size:clamp(34px,5.4vw,60px)}
+.divider p{color:#cfcbc4;max-width:60ch;margin-top:14px;font-size:17px}
+
+@media(max-width:900px){
+ .hero .wrap{grid-template-columns:1fr}
+ .portrait{order:-1;justify-self:start;max-width:260px}
+ .portrait::before{inset:12px -12px -12px 12px}
+ .stats{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .stats div:nth-child(2){border-right:0}
+ .stats div:nth-child(-n+2){border-bottom:1px solid var(--line)}
+ .srow{grid-template-columns:1fr;gap:10px}
+ .certfeat{grid-template-columns:1fr}
+}
 </style>
 </head>
 <body>
-<nav><div class="wrap"><b>Fady<i>.</i></b><a href="#work">Work</a><a href="#events">Events</a><a href="#moments">Moments</a><a href="#places">Places</a><a href="#about">About</a><a href="#contact">Contact</a></div></nav>
+<nav><div class="wrap"><b>Fady<i>.</i></b><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#certifications">Certifications</a><a href="#experience">Experience</a><a href="#life">Life</a><a href="#contact">Contact</a></div></nav>
 
 <header class="hero">
-  <div class="txt">
-    <div class="kicker">Cyber Security student at APU · Kuala Lumpur</div>
-    <h1>Fady <span>Mohamed</span></h1>
-    <p class="lead">Egyptian, studying Computer Science (Cyber Security) at Asia Pacific University in Malaysia. Off the keyboard: event crews, concerts, car meets and new cities.</p>
-    <div class="tags"><span>Cyber Security</span><span>CTF player</span><span>Java</span><span>Networking</span><span>Event crew</span></div>
-    <p class="flags">Lived in <b>Egypt</b>, <b>Dubai</b> and <b>Malaysia</b> · travelled to <b>Indonesia</b> and the <b>US</b></p>
+  <div class="wrap">
+    <div>
+      <div class="role"><i></i>Open to cybersecurity internships, May to August 2027</div>
+      <h1>Fady Mohamed <span>Abdalla</span></h1>
+      <p class="lead">Computer Science (Cyber Security) student at Asia Pacific University, Malaysia, focused on security operations. I configure networks and Linux servers, set up monitoring, and build web and AI prototypes in university projects.</p>
+      <div class="cta"><a class="btn pri" href="https://www.linkedin.com/in/fadi-mohamed22">LinkedIn</a><a class="btn" href="https://github.com/fady-abdalla">GitHub</a><a class="btn" href="#projects">View projects</a></div>
+      <div class="facts-row"><span><b>BSc Computer Science (Cyber Security)</b> · APU, 2025 to 2027</span><span><b>Kuala Lumpur</b>, Malaysia</span><span><b>Arabic</b> and <b>English</b></span></div>
+    </div>
+    <div class="portrait"><img src="img/headshot.jpg" alt="Formal portrait of Fady Mohamed Abdalla in a dark suit and tie"></div>
   </div>
-  <div class="ph"><img src="img/hero.jpg" alt="Fady standing in a misty courtyard, arms crossed"></div>
+  <div class="wrap stats">
+    <div><strong>9</strong><span>Certificates earned</span></div>
+    <div><strong>6</strong><span>University projects</span></div>
+    <div><strong>4 mo</strong><span>IT department experience</span></div>
+    <div><strong>CTF</strong><span>Player and SOC trainee</span></div>
+  </div>
 </header>
 
-<section id="work" class="work">
+<section id="skills" class="work">
   <div class="wrap rev">
-    <div class="kicker">Work</div>
-    <h2>Projects and experience</h2>
-    <p class="intro">BSc Computer Science (Cyber Security) at Asia Pacific University (APU), Malaysia, 2025 to 2027. Aspiring security engineer (SOC and operations), CTF player, and looking for a cybersecurity internship for May to August 2027.</p>
+    <div class="kicker">Tech stack</div>
+    <h2>What I work with</h2>
+    <div class="stack">
+      <div class="srow"><h3>Security</h3><div class="badges b-sec"><span>SOC (security operations)</span><span>CTF</span><span>Cloud security (AWS)</span><span>Secure network administration</span></div></div>
+      <div class="srow"><h3>Networking</h3><div class="badges b-net"><span>Cisco Packet Tracer</span><span>VLANs &amp; trunking</span><span>DHCP &amp; DNS</span><span>Wireless networking</span><span>IoT networking</span></div></div>
+      <div class="srow"><h3>Systems</h3><div class="badges b-sys"><span>Linux (Rocky &amp; Ubuntu)</span><span>Red Hat</span><span>Apache web server</span><span>Samba</span><span>Prometheus &amp; Grafana</span><span>VirtualBox</span></div></div>
+      <div class="srow"><h3>Programming</h3><div class="badges b-code"><span class="lang-py">Python</span><span class="lang-java">Java</span><span class="lang-cpp">C++</span><span class="lang-cs">C# / .NET</span><span>HTML &amp; CSS</span><span>OOP</span></div></div>
+      <div class="srow"><h3>AI &amp; design</h3><div class="badges b-ai"><span>AI-based applications</span><span>Firebase</span><span>Figma</span><span>UI/UX prototyping</span><span>System analysis &amp; design</span></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="projects" class="work" style="padding-top:0">
+  <div class="wrap rev">
+    <div class="kicker">Projects</div>
+    <h2>University projects</h2>
     <div class="pgrid">
+      <article class="proj"><h3>TravelMind AI</h3><p>AI-powered website that helps users with travel and university-related needs, built in Year 1, along with several website and app prototypes for university projects.</p><div class="chips"><span>AI</span><span>Web</span><span>Prototyping</span></div></article>
+      <article class="proj"><h3>Network monitoring lab</h3><p>Configured Linux server services on Rocky Linux and Ubuntu, including DNS, Apache and Samba, and set up Prometheus, Grafana and Node Exporter monitoring, documented in a full lab report.</p><div class="chips"><span>Linux</span><span>Prometheus</span><span>Grafana</span><span>Samba</span></div></article>
+      <article class="proj"><h3>CyberNex Solutions</h3><p>Systems development project for a fictional security company. I led a team of six and wrote the requirements specification, the prototype walkthrough and the context diagram.</p><div class="chips"><span>Team lead</span><span>SRS</span><span>DFD</span><span>System design</span></div></article>
       <article class="proj"><h3>Hospital Management System</h3><p>Java desktop system for a fictional medical centre, with four user roles (admin staff, medical managers, doctors, patients), a Swing interface and text-file storage, built around OOP principles.</p><div class="chips"><span>Java</span><span>Swing</span><span>OOP</span><span>Group project</span></div></article>
       <article class="proj"><h3>FoodLoop</h3><p>ASP.NET Core web app for an NGO working on a UN Sustainable Development Goal, with a database design and feature flowcharts behind it. Each team member builds an interactive feature.</p><div class="chips"><span>C#</span><span>.NET</span><span>Web</span><span>Group project</span></div></article>
-      <article class="proj"><h3>CyberNex Solutions</h3><p>Systems development project for a fictional security company. I led a team of six and wrote the requirements specification, the prototype walkthrough and the context diagram.</p><div class="chips"><span>Team lead</span><span>SRS</span><span>System design</span></div></article>
-      <article class="proj"><h3>Network monitoring lab</h3><p>Set up Prometheus and Grafana monitoring on Rocky Linux 9 with an Ubuntu client, plus a Samba file server, and documented the full build in a lab report.</p><div class="chips"><span>Linux</span><span>Prometheus</span><span>Grafana</span><span>Samba</span></div></article>
+      <article class="proj"><h3>Network builds in Packet Tracer</h3><p>Designed and configured network infrastructures in Cisco Packet Tracer with VLANs, trunking, DHCP, DNS, wireless networking and IoT devices.</p><div class="chips"><span>Cisco</span><span>VLANs</span><span>DHCP</span><span>IoT</span></div></article>
     </div>
-    <div class="skillset"><div class="kicker">Skills</div><div class="chips big"><span>Python</span><span>C++</span><span>Java</span><span>C# / .NET</span><span>AI</span><span>SOC (security operations)</span><span>Linux</span><span>Networking</span><span>Cloud security (AWS)</span><span>Red Hat Linux</span><span>CTF</span><span>Prometheus &amp; Grafana</span><span>OOP</span><span>System design</span><span>Web apps</span></div></div>
-    <div class="certs"><div class="kicker">Certifications</div><div class="cgrid"><div class="cert"><b>CCNA: Switching, Routing, and Wireless Essentials</b><span>Cisco · Dec 2026</span></div><div class="cert"><b>Network Support and Security</b><span>Cisco · Nov 2026</span></div><div class="cert"><b>Red Hat System Administration I (RH124)</b><span>Red Hat · Sep 2026</span></div><div class="cert"><b>Getting Started with Linux Fundamentals (RH104)</b><span>Red Hat · Sep 2026</span></div><div class="cert"><b>CCNA: Introduction to Networks</b><span>Cisco · Jul 2026</span></div><div class="cert"><b>Cloud Security Builder, AWS Academy Graduate</b><span>Amazon Web Services · Feb 2026</span></div><div class="cert"><b>Cloud Security Foundations, AWS Academy Graduate</b><span>Amazon Web Services · Feb 2026</span></div><div class="cert"><b>Building a Full Stack AI Solution using Firebase</b><span>Google Developer Groups On Campus Malaysia · Feb 2026</span></div></div></div>
+  </div>
+</section>
+
+<section id="certifications" class="work" style="padding-top:0">
+  <div class="wrap rev">
+    <div class="kicker">Certifications</div>
+    <h2>Certifications and events</h2>
+    <div class="certfeat">
+      <a class="img" href="img/nexconnect.jpg" target="_blank" rel="noopener"><img src="img/nexconnect.jpg" alt="NEXCONNECT 2026 Certificate of Participation awarded to Fady Mohamed Abdalla"></a>
+      <div>
+        <span class="tagline">Latest · Nov 2026</span>
+        <h3>NEXCONNECT 2026</h3>
+        <p>Certificate of Participation. A three-day event at APU that brought academia and industry together on cloud computing, IoT, AI, IPv6 and networking.</p>
+        <p class="meta">School of Technology, Asia Pacific University · 17 to 19 November 2026</p>
+      </div>
+    </div>
+    <div class="cgrid"><div class="cert"><b>CCNA: Switching, Routing, and Wireless Essentials</b><span>Cisco · Dec 2026</span></div><div class="cert"><b>Network Support and Security</b><span>Cisco · Nov 2026</span></div><div class="cert"><b>Red Hat System Administration I (RH124)</b><span>Red Hat · Sep 2026</span></div><div class="cert"><b>Getting Started with Linux Fundamentals (RH104)</b><span>Red Hat · Sep 2026</span></div><div class="cert"><b>CCNA: Introduction to Networks</b><span>Cisco · Jul 2026</span></div><div class="cert"><b>Cloud Security Builder, AWS Academy Graduate</b><span>Amazon Web Services · Feb 2026</span></div><div class="cert"><b>Cloud Security Foundations, AWS Academy Graduate</b><span>Amazon Web Services · Feb 2026</span></div><div class="cert"><b>Building a Full Stack AI Solution using Firebase</b><span>Google Developer Groups On Campus Malaysia · Feb 2026</span></div></div>
+  </div>
+</section>
+
+<section id="experience" class="work" style="padding-top:0">
+  <div class="wrap rev">
+    <div class="kicker">Experience</div>
+    <h2>Experience and training</h2>
     <div class="xrow">
       <div class="x"><div class="kicker">Experience</div><h3>IT department, Winners</h3><p>About four months of hands-on IT work.</p></div>
       <div class="x"><div class="kicker">Training</div><h3>APU SOC Elite program</h3><p>Security operations training at APU.</p><h3 class="mt">Cisco Ethical Hacking</h3><p>In progress.</p></div>
@@ -165,6 +256,8 @@ footer b{color:var(--ink);font-family:Archivo;font-stretch:80%;font-size:22px}
     </div>
   </div>
 </section>
+
+<div id="life" class="divider"><div class="wrap rev"><div class="kicker">Life</div><h2>Off the keyboard</h2><p>Event crews, friends, food and new cities. The other half of the story.</p></div></div>
 
 <section id="events" class="feat">
   <div class="wrap rev">
@@ -201,7 +294,7 @@ footer b{color:var(--ink);font-family:Archivo;font-stretch:80%;font-size:22px}
       <article class="card wide"><img src="img/engine.jpg" alt="A modified engine bay lit with blue LEDs"><div><h3>Under the hood</h3><p>Builds worth stopping for.</p></div></article>
       <article class="card wide"><img src="img/bowling.jpg" alt="Friends bowling at Ampang Superbowl"><div><h3>Ampang Superbowl</h3><p>Bowling nights with friends.</p></div></article>
       <article class="card"><video src="img/locked-in.mp4" poster="img/locked-in-poster.jpg" muted loop playsinline autoplay preload="metadata" aria-label="Fady training at the gym"></video><div><h3>Locked in</h3><p>Gym sessions, no days off.</p></div></article>
-      <article class="card wide"><img class="upper" src="img/gym-friend.jpg" alt="Fady training at the gym, selfie with a friend"><div><h3>Gym partner</h3><p>Leg day with the crew.</p></div></article>
+      <article class="card wide"><img class="upper" src="img/gym-friend.jpg" alt="Fady training at the gym, selfie with a friend"><div><h3>Gym partner</h3><p>Trying to be jacked or lean, still not sure.</p></div></article>
       <article class="card full"><div class="quad"><img src="img/food.jpg" alt="Fady eating a burger at a restaurant"><img src="img/food-2.jpg" alt="A plate of nasi lemak with fried chicken and egg"><img src="img/food-4.jpg" alt="Steak with fries and pepper sauce"><img src="img/food-3.jpg" alt="Dessert tray with a croissant, iced matcha and a strawberry dessert"><img src="img/food-5.jpg" alt="Home-cooked table with stuffed vine leaves and stuffed pigeons"><img src="img/food-7.jpg" alt="Clay-pot dishes on a patterned table"><img src="img/food-9.jpg" alt="Stew, rice and grilled skewers"><img src="img/food-6.jpg" alt="Ravioli at a restaurant"><img src="img/food-8.jpg" alt="Pizza on a blue tiled table"></div><div><h3>With food</h3><p>Home cooking, burgers, nasi lemak, pasta, a good dessert, and my favourite meal: steak. Swipe for more.</p></div></article>
       <article class="card full"><div class="uni"><img src="img/group.jpg" alt="Fady with four classmates in a classroom, laptops with stickers on the desk"><img src="img/walk-uni.jpg" alt="Friends walking under a flyover on the way to campus"><img src="img/study.jpg" alt="Desk with a laptop showing Java notes on overloaded methods"></div><div class="uv"><video src="img/lecture.mp4" poster="img/lecture-poster.jpg" muted loop playsinline autoplay preload="metadata" aria-label="A lecture slide on floating point numbers"></video><video src="img/class-build.mp4" poster="img/class-build-poster.jpg" muted loop playsinline autoplay preload="metadata" aria-label="Building shapes with classmates in a class activity"></video></div><div><h3>Uni life at APU</h3><p>Walking to campus with the crew, lectures, hands-on class activities, group assignment sessions, then late nights with Java and coursework.</p></div></article>
     </div>
@@ -231,11 +324,11 @@ footer b{color:var(--ink);font-family:Archivo;font-stretch:80%;font-size:22px}
       <div>
         <div class="kicker">About</div>
         <h2>Security mind, people person</h2>
-        <p class="intro">Computer Science (Cyber Security) student at Asia Pacific University, Malaysia, with hands-on IT experience and a habit of saying yes to new places and big events.</p>
+        <p class="intro">Egyptian, 21, studying in Malaysia after living in Dubai. I like learning by building things, and saying yes to new places and big events.</p>
         <div class="skills">
-          <div><b>Tech</b><span>Java, IntelliJ IDEA, secure network administration, monitoring</span></div>
           <div><b>On the ground</b><span>University event crew, team leader on group projects</span></div>
-          <div><b>Languages</b><span>Arabic, English</span></div>
+          <div><b>Free time</b><span>Gym, football, running with friends, car meets, travel</span></div>
+          <div><b>Languages</b><span>Arabic (native), English (fluent)</span></div>
         </div>
       </div>
     </div>
@@ -246,11 +339,11 @@ footer b{color:var(--ink);font-family:Archivo;font-stretch:80%;font-size:22px}
   <div class="wrap rev">
     <div class="kicker">Contact</div>
     <h2>Let's talk</h2>
-    <div class="links"><a href="https://www.instagram.com/fadi_mohamed66/">Instagram<small>@fadi_mohamed66</small></a><a href="https://github.com/fady-abdalla">GitHub<small>fady-abdalla</small></a><a href="https://www.linkedin.com/in/fadi-mohamed22">LinkedIn<small>fadi-mohamed22</small></a></div>
+    <div class="links"><a href="https://www.linkedin.com/in/fadi-mohamed22">LinkedIn<small>fadi-mohamed22</small></a><a href="https://github.com/fady-abdalla">GitHub<small>fady-abdalla</small></a><a href="https://www.instagram.com/fadi_mohamed66/">Instagram<small>@fadi_mohamed66</small></a></div>
   </div>
 </section>
 
-<footer><div class="wrap"><b>Fady Mohamed</b><span>Kuala Lumpur, Malaysia · 2026</span></div></footer>
+<footer><div class="wrap"><b>Fady Mohamed Abdalla</b><span>Kuala Lumpur, Malaysia · 2026</span></div></footer>
 
 <script>
 {
